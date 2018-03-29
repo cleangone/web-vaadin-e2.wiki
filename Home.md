@@ -6,4 +6,5 @@ Experiment One was a web app that used the Vaadin 7 web app platform and a Mongo
 
 Experiment Two rebuilt Experiment One using Vaadin 8, the AWS Dynamo DB, AWS S3 for image storage, and deployed on an AWS EC2 instance.
 
-It is installed at [e2.cleangone.xyz](http://e2.cleangone.xyz), with the main reference implementation school at  [e2.cleangone.xyz/big](http://e2.cleangone.xyz/big)
+Each organization has a direct link, and the reference implementation school at [e2.cleangone.xyz/big](http://e2.cleangone.xyz/big)  
+
